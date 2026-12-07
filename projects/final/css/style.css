@@ -1,0 +1,90 @@
+body {
+    background-color: #202833;
+    color: #eeebda;
+    font-size: 14px;
+    font-family: "Cormorant Garamond", serif;
+    cursor: default;
+}
+
+main {
+    padding: 2em 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+#title {
+    background-color: #eeebda;
+    color: #202833;
+    padding: 2em 0;
+    text-align: center;
+}
+
+#title img {
+    width: auto;
+}
+
+h1 {
+    font-family: "Forum", serif;
+    font-weight: 700;
+}
+
+h2 {
+    font-family: "Bitcount Single", system-ui;
+    font-size: 1em;
+}
+
+h3 {
+    font-family: "Forum", serif;
+    font-size: 1.5em;
+    font-weight: 700;
+}
+
+section {
+    margin: 1em 0;
+    padding: 1em .5em;
+}
+
+ul {
+    border-left: 5px #eeebda
+}
+
+a {
+    color: #f6e8a7;
+}
+
+#summary a {
+    font-size: 1.25em;
+    color: #202833;
+    text-decoration: none;
+}
+
+#summary {
+    background-color: #eeebda;
+    color: #202833;
+    padding: .5em 2em;
+}
+
+#identities {
+    background-color: white;
+
+}
+
+#identities p {
+    color: #202833;
+}
+
+#engagement {
+    background-color: white;
+    margin: 1em 0;
+}
+
+#revenue {
+    background-color: white;
+    margin: 1em 0;
+}
+
+img {
+    padding: 0 1em 3em 0;
+}
